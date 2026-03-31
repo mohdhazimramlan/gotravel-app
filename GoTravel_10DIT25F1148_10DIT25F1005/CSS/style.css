@@ -1,0 +1,45 @@
+/* home.html */ 
+.logo {
+    width: 120px;
+}
+
+.custom-card {
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.custom-card:hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+
+/* gallery.html */
+.col-lg-8 {
+    width: 100%;
+    max-width: 1000px; 
+}
+
+/* Besarkan carousel */
+.carousel-demo img {
+    height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+header {
+    text-align: center;
+}
+
+.container-fluid {
+    padding-left: 0;
+    padding-right: 0;
+}
+
+.thumbs img {
+    width: 100px;
+    height: 60px;
+    object-fit: cover;
+    cursor: pointer;
+    opacity: 0.6;
+    transition: 0.3s;
+}
